@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doceria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>🍰 Doceria</header>
+
+    <div class="container-produtos">
+
+        <div class="produto">
+            <img src="https://i.pinimg.com/1200x/01/11/6e/01116e576fcf5affe6e7979ea1ae294e.jpg" alt="Tiramisu">
+            <h2>Tiramisu</h2>
+            <p>Clássica sobremesa italiana feita com camadas de biscoito embebido em café, creme mascarpone e cacau em pó.</p>
+            <span>R$ 20,00</span>
+            <button onclick="fazerPedido('Tiramisu', 20.00)">Fazer compra</button>
+        </div>
+
+        <div class="produto">
+            <img src="https://i.pinimg.com/736x/0f/1c/cb/0f1ccbc2ca61a18357821a61ca108154.jpg" alt="Biscoff Cheesecake">
+            <h2>Biscoff Cheesecake</h2>
+            <p>Cheesecake cremoso com a famosa pasta Biscoff, cobertura crocante e sabor caramelizado irresistível.</p>
+            <span>R$ 25,00</span>
+            <button onclick="fazerPedido('Biscoff Cheesecake', 25.00)">Fazer compra</button>
+        </div>
+
+        <div class="produto">
+            <img src="https://i.pinimg.com/736x/24/e0/99/24e099bdf1da2265a23df3c15c49711f.jpg" alt="Brownie">
+            <h2>Brownie</h2>
+            <p>Brownie de chocolate intenso, macio por dentro e levemente crocante por fora.</p>
+            <span>R$ 15,00</span>
+            <button onclick="fazerPedido('Brownie', 15.00)">Fazer compra</button>
+        </div>
+
+        <div class="produto">
+            <img src="https://i.pinimg.com/736x/7f/f1/62/7ff16204c92435ee9933323eb8242f05.jpg" alt="Cinnamon Roll">
+            <h2>Cinnamon Roll</h2>
+            <p>Massa macia e amanteigada enrolada com canela e coberta com uma deliciosa cobertura doce.</p>
+            <span>R$ 18,00</span>
+            <button onclick="fazerPedido('Cinnamon Roll', 18.00)">Fazer compra</button>
+        </div>
+
+        <div class="produto">
+            <img src="https://i.pinimg.com/1200x/bc/e1/09/bce1093e0a6442e4e7fa4f313fbcfa9a.jpg" alt="Tortinhas de Baunilha">
+            <h2>Tortinhas de Baunilha</h2>
+            <p>Delicadas tortinhas recheadas com creme de baunilha suave e finalizadas com um toque especial.</p>
+            <span>R$ 35,00</span>
+            <button onclick="fazerPedido('Tortinhas de Baunilha', 35.00)">Fazer compra</button>
+        </div>
+
+        <div class="produto">
+            <img src="https://i.pinimg.com/736x/63/8b/62/638b623593f0961ce23b0cd86e612e1a.jpg" alt="Bolo Matilda">
+            <h2>Bolo Matilda</h2>
+            <p>Bolo de chocolate extremamente fofinho, recheado e coberto com muito brigadeiro cremoso.</p>
+            <span>R$ 27,50</span>
+            <button onclick="fazerPedido('Bolo Matilda', 27.50)">Fazer compra</button>
+        </div>
+
+        <div class="produto">
+            <img src="https://i.pinimg.com/1200x/71/18/ad/7118ada48632c118805a950db153667a.jpg" alt="Cookies">
+            <h2>Cookies</h2>
+            <p>Cookies artesanais com casquinha crocante por fora e interior macio cheio de sabor.</p>
+            <span>R$ 13,00</span>
+            <button onclick="fazerPedido('Cookies', 13.00)">Fazer compra</button>
+        </div>
+
+        <div class="produto">
+            <img src="https://i.pinimg.com/736x/12/80/3b/12803b2fad1b9a3f92626ae3b507bad1.jpg" alt="Croissant com Pistache">
+            <h2>Croissant com Pistache</h2>
+            <p>Croissant folhado e amanteigado recheado com um delicioso creme de pistache.</p>
+            <span>R$ 27,90</span>
+            <button onclick="fazerPedido('Croissant com Pistache', 27.90)">Fazer compra</button>
+        </div>
+
+        <div class="produto">
+            <img src="https://i.pinimg.com/736x/8f/56/9e/8f569e3cbb5730454c3e0a4915e54357.jpg" alt="Café">
+            <h2>Café</h2>
+            <p>Café preparado com grãos selecionados, aroma marcante e sabor perfeito para qualquer momento.</p>
+            <span>R$ 10,00</span>
+            <button onclick="fazerPedido('Café', 10.00)">Fazer compra</button>
+        </div>
+
+        <div class="produto">
+            <img src="https://i.pinimg.com/1200x/85/f1/2e/85f12e1abcb750b2a104fe035f6c523d.jpg" alt="Sucos">
+            <h2>Sucos Naturais</h2>
+            <p>Sucos naturais refrescantes preparados com frutas selecionadas para uma experiência cheia de sabor.</p>
+            <span>R$ 15,00</span>
+            <button onclick="fazerPedido('Suco Natural', 15.00)">Fazer compra</button>
+        </div>
+
+    </div>
+
+    <div class="resumo">
+        <h2 id="contador">Total de produtos: 0</h2>
+        <h2 id="faturamento">Total do pedido: R$ 0,00</h2>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
